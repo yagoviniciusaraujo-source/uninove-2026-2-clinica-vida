@@ -1,5 +1,48 @@
-bin/
-obj/
+## .gitignore para projetos .NET (baseado no modelo oficial do dotnet new gitignore)
+
+# Pastas de build
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+
+# Arquivos de usuário e IDE
 *.user
-appsettings.Development.json
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# Resultados de testes e cobertura
+[Tt]est[Rr]esult*/
+*.trx
+coverage*.json
+coverage*.xml
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Configuração local com segredos
+appsettings.Development.local.json
+*.env
+
+# Sistema operacional
 .DS_Store
+Thumbs.db

@@ -12,3 +12,8 @@ aplicação completa entregue na Aula 20. O enunciado completo do case está em
 - RA: 925113907
 - Turma: (quarta ou quinta) quinta
 - O que espero aprender: evoluir
+
+## Ambiente .NET
+
+- SDK: .NET 10 LTS (`TargetFramework` net10.0; confira a versão com `dotnet --list-sdks`)
+- Executar: `cd ClinicaVida.Web` e depois `dotnet watch run`
