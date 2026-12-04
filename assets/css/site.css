@@ -142,3 +142,34 @@ legend {
 @media (min-width: 1024px) {
   .form-grid { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* ==========================================================
+   Aula 06: avisos de validação, resumo e busca
+   ========================================================== */
+.oculto { display: none; }
+.aviso { color: #C84B31; font-size: 0.9rem; }
+.campo-invalido { border-color: #C84B31; }
+.campo input.campo-invalido { border-color: #C84B31; }   /* vence o .campo input acima */
+
+#resumo-agendamento {
+  margin-top: 20px;
+  padding: 16px;
+  background-color: #FFFFFF;
+  border-left: 4px solid var(--vida-secundaria);
+  border-radius: 6px;
+}
+
+.busca {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 360px;
+  margin-bottom: 20px;
+}
+
+.busca input {
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid var(--vida-borda);
+  border-radius: 6px;
+}
