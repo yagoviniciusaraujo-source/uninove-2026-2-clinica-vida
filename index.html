@@ -5,14 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Clínica Vida+: consulte especialidades e horários disponíveis e solicite seu agendamento online.">
     <title>Clínica Vida+ | Agendamento de consultas</title>
+    <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
     <header>
-        <p><a href="#inicio"><strong>Clínica Vida+</strong></a></p>
+        <p class="logo"><a href="#inicio"><strong>Clínica Vida+</strong></a></p>
         <nav aria-label="Navegação principal">
             <ul>
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#especialidades">Especialidades</a></li>
+                <li><a href="#horarios">Horários</a></li>
                 <li><a href="#como-agendar">Como agendar</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
@@ -27,32 +29,70 @@
                 disponíveis e solicita o seu agendamento online. A recepção confirma
                 a consulta e o médico já recebe a sua agenda atualizada.
             </p>
-            <p><a href="#como-agendar">Veja como agendar</a></p>
+            <p><a class="botao" href="#como-agendar">Veja como agendar</a></p>
         </section>
 
         <section id="especialidades" aria-labelledby="titulo-especialidades">
             <h2 id="titulo-especialidades">Especialidades</h2>
             <p>Conheça as áreas de atuação do nosso corpo clínico.</p>
 
-            <article>
-                <h3>Cardiologia</h3>
-                <p>Prevenção, diagnóstico e acompanhamento de doenças do coração e da circulação.</p>
-            </article>
+            <div class="cards">
+                <article class="card">
+                    <h3>Cardiologia</h3>
+                    <p>Prevenção, diagnóstico e acompanhamento de doenças do coração e da circulação.</p>
+                </article>
 
-            <article>
-                <h3>Pediatria</h3>
-                <p>Cuidado com a saúde de bebês, crianças e adolescentes, do nascimento aos 18 anos.</p>
-            </article>
+                <article class="card">
+                    <h3>Pediatria</h3>
+                    <p>Cuidado com a saúde de bebês, crianças e adolescentes, do nascimento aos 18 anos.</p>
+                </article>
 
-            <article>
-                <h3>Dermatologia</h3>
-                <p>Tratamento de condições da pele, cabelos e unhas.</p>
-            </article>
+                <article class="card">
+                    <h3>Dermatologia</h3>
+                    <p>Tratamento de condições da pele, cabelos e unhas.</p>
+                </article>
 
-            <article>
-                <h3>Ortopedia</h3>
-                <p>Atendimento a lesões e problemas de ossos, músculos e articulações.</p>
-            </article>
+                <article class="card">
+                    <h3>Ortopedia</h3>
+                    <p>Atendimento a lesões e problemas de ossos, músculos e articulações.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="horarios" aria-labelledby="titulo-horarios">
+            <h2 id="titulo-horarios">Horários de atendimento</h2>
+            <table>
+                <caption>Dias e horários de atendimento por especialidade</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Especialidade</th>
+                        <th scope="col">Dias</th>
+                        <th scope="col">Horário</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Cardiologia</td>
+                        <td>Segunda e quarta</td>
+                        <td>8h às 12h</td>
+                    </tr>
+                    <tr>
+                        <td>Pediatria</td>
+                        <td>Segunda a sexta</td>
+                        <td>8h às 18h</td>
+                    </tr>
+                    <tr>
+                        <td>Dermatologia</td>
+                        <td>Terça e quinta</td>
+                        <td>13h às 18h</td>
+                    </tr>
+                    <tr>
+                        <td>Ortopedia</td>
+                        <td>Quarta e sexta</td>
+                        <td>9h às 17h</td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
 
         <section id="como-agendar" aria-labelledby="titulo-como-agendar">

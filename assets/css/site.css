@@ -1,0 +1,171 @@
+/* ==========================================================
+   Clínica Vida+ | Identidade visual da página inicial
+   ========================================================== */
+
+/* 1. Paleta e tipografia em variáveis (custom properties) */
+:root {
+  --vida-primaria: #0B7A75;      /* verde-azulado: saúde e confiança */
+  --vida-primaria-escura: #075A56;
+  --vida-destaque: #F2A541;      /* laranja suave para chamadas */
+  --vida-fundo: #F5F8F8;
+  --vida-superficie: #FFFFFF;
+  --vida-texto: #1F2D3D;
+  --vida-texto-suave: #5B6B7A;
+  --vida-borda: #D9E2E2;
+
+  --vida-fonte-texto: "Segoe UI", Roboto, Arial, sans-serif;
+  --vida-fonte-titulo: Georgia, "Times New Roman", serif;
+  --vida-tamanho-base: 16px;
+  --vida-raio: 8px;
+}
+
+/* 2. Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--vida-fonte-texto);
+  font-size: var(--vida-tamanho-base);
+  line-height: 1.6;
+  color: var(--vida-texto);
+  background-color: var(--vida-fundo);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--vida-fonte-titulo);
+  color: var(--vida-primaria-escura);
+  line-height: 1.25;
+}
+
+a {
+  color: var(--vida-primaria);
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+section {
+  padding: 32px 0;
+}
+
+/* 3. Cabeçalho */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px 32px;
+  background-color: var(--vida-primaria);
+}
+
+header a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.logo {
+  margin: 0;
+  font-family: var(--vida-fonte-titulo);
+  font-size: 1.5rem;
+}
+
+/* 4. Menu */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 8px 14px;
+  border-radius: var(--vida-raio);
+  font-weight: 600;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: var(--vida-primaria-escura);
+}
+
+/* Chamada da seção inicial */
+.botao {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: var(--vida-raio);
+  background-color: var(--vida-destaque);
+  color: var(--vida-texto);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.botao:hover,
+.botao:focus {
+  background-color: var(--vida-primaria);
+  color: #FFFFFF;
+}
+
+/* 5. Cards das especialidades */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  background-color: var(--vida-superficie);
+  border: 1px solid var(--vida-borda);
+  border-top: 4px solid var(--vida-primaria);
+  border-radius: var(--vida-raio);
+  box-shadow: 0 2px 6px rgba(31, 45, 61, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card p {
+  margin-bottom: 0;
+  color: var(--vida-texto-suave);
+}
+
+/* 6. Tabela e rodapé (código do passo 5 do laboratório) */
+table { width: 100%; border-collapse: collapse; background-color: #FFFFFF; }
+
+th {
+  background-color: var(--vida-primaria);
+  color: #FFFFFF;
+  text-align: left;
+  padding: 12px 16px;
+}
+
+td { padding: 12px 16px; border-bottom: 1px solid var(--vida-borda); }
+
+caption {
+  margin-bottom: 8px;
+  text-align: left;
+  color: var(--vida-texto-suave);
+}
+
+footer {
+  background-color: var(--vida-texto);
+  color: #FFFFFF;
+  padding: 24px 32px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 4px 0;
+}
