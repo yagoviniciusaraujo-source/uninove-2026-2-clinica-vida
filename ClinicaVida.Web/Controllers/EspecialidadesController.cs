@@ -1,3 +1,4 @@
+using ClinicaVida.Web.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ClinicaVida.Web.Controllers;
@@ -8,7 +9,16 @@ public class EspecialidadesController : Controller
     {
         ViewData["Titulo"] = "Especialidades da Clínica Vida+";
 
-        return View();
+        // Quantos médicos atendem em cada especialidade: chave = Id da especialidade
+        var contagem = new Dictionary<int, int>();
+
+        foreach (var e in ClinicaEmMemoria.Especialidades)
+        {
+            contagem[e.Id] = ClinicaEmMemoria.Medicos.Count(m => m.EspecialidadeId == e.Id);
+        }
+
+        ViewBag.MedicosPorEspecialidade = contagem;
+        return View(ClinicaEmMemoria.Especialidades);   // @model IEnumerable<Especialidade>
     }
 
     public IActionResult Details(int id, string nome)
