@@ -84,3 +84,61 @@ footer {
   padding: 24px 32px;
   margin-top: 40px;
 }
+
+/* ==========================================================
+   Aula 05: formulário de agendamento (mobile first)
+   ========================================================== */
+fieldset {
+  margin: 0 0 24px 0;
+  padding: 20px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--vida-borda);
+  border-radius: 8px;
+}
+
+legend {
+  padding: 0 8px;
+  font-weight: 600;
+  color: var(--vida-primaria);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid var(--vida-borda);
+  border-radius: 6px;
+}
+
+.form-agendamento button {
+  padding: 10px 24px;
+  font: inherit;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: var(--vida-primaria);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-grid {                 /* base: o celular, uma coluna */
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px 24px;
+}
+
+.campo { display: flex; flex-direction: column; gap: 6px; }
+.campo-largo { grid-column: 1 / -1; }   /* ocupa a linha inteira */
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus { outline: 3px solid #C84B31; }
+
+@media (min-width: 640px) {
+  .form-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .form-grid { grid-template-columns: repeat(3, 1fr); }
+}
